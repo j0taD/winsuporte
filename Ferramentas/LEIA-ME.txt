@@ -1,0 +1,12 @@
+PASTA DE FERRAMENTAS PORTATEIS - WINSUPORTE
+===========================================
+
+Coloque aqui ferramentas portateis para uso offline (ex: rodando o WinSuporte
+direto de um pendrive de suporte tecnico em qualquer cliente ou empresa).
+
+Exemplos suportados automaticamente:
+  - Ferramentas\OfficeToolPlus\Office Tool Plus.exe
+    (Se nao existir aqui, o WinSuporte baixa automaticamente a ultima release oficial.)
+
+Obs.: Arquivos colocados aqui sao ignorados pelo Git (.gitignore) para manter
+o repositorio leve e limpo.

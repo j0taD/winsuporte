@@ -1,0 +1,53 @@
+{
+    "AppName": "WinSuporte",
+    "ShortName": "WS",
+    "Author": "j0taD",
+    "RepositoryUrl": "https://github.com/j0taD/winsuporte",
+    "PanelTitle": "WinSuporte - Kit de Suporte TI Windows",
+    "Subtitle": "Toolkit Portátil de Diagnóstico e Manutenção Windows",
+    "Version": "1.0.0",
+    "Theme": {
+        "Primary": "#0EA5E9",
+        "PrimaryHover": "#38BDF8",
+        "PrimaryDark": "#0369A1",
+        "BgMain": "#0B0F19",
+        "BgSidebar": "#111827",
+        "BgSurface": "#161E2E",
+        "BgCard": "#1E293B",
+        "BgCardHover": "#243247",
+        "Border": "#293548",
+        "TextPrimary": "#F8FAFC",
+        "TextSecondary": "#94A3B8",
+        "TextMuted": "#64748B",
+        "Success": "#22C55E",
+        "Warning": "#F59E0B",
+        "Error": "#EF4444",
+        "Info": "#38BDF8"
+    },
+    "CustomEnvironment": {
+        "CompanyName": "",
+        "ExpectedDomain": "",
+        "CustomShares": [],
+        "CustomHosts": [],
+        "CustomMailServers": []
+    },
+    "Connectivity": {
+        "ExternalHosts": [
+            "8.8.8.8",
+            "1.1.1.1",
+            "google.com",
+            "microsoft.com"
+        ]
+    },
+    "Office": {
+        "PortalUrl": "https://myaccount.microsoft.com/",
+        "OfficeToolPlusRepo": "https://api.github.com/repos/YerongAI/Office-Tool/releases/latest",
+        "OfficeToolPlusFallbackUrl": "https://otp.landian.vip/en-us/download.html"
+    },
+    "FallbackLogDir": "C:\\ProgramData\\WinSuporte\\Logs",
+    "FallbackReportDir": "C:\\ProgramData\\WinSuporte\\Relatorios",
+    "Links": {
+        "GitHubRepo": "https://github.com/j0taD/winsuporte",
+        "Microsoft365": "https://myaccount.microsoft.com/"
+    }
+}

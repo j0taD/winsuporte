@@ -1,0 +1,17 @@
+# Logs gerados em execucao
+Logs/*
+!Logs/.gitkeep
+
+# Relatorios exportados
+Relatorios/
+*.log
+
+# Ferramentas portateis baixadas localmente (ex: Office Tool Plus)
+Ferramentas/*
+!Ferramentas/LEIA-ME.txt
+
+# Temporarios do Windows / editor
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
