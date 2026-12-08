@@ -57,7 +57,7 @@ if (-not $Preview -and -not $mutex.WaitOne(0)) {
 $LogFile = Initialize-PanelLog -RootPath $RootPath -Config $Config
 Write-PanelLog -Action 'WinSuporte (GUI) aberto' -Status 'INFO' -LogFile $LogFile
 
-# --- Paleta Dark Slate + Cyan (configurável em config.json) ------------------
+# --- Paleta Dark Slate + #2300BD (configurável em config.json) ---------------
 $T = $Config.Theme
 $Colors = @{
     Primary       = ConvertFrom-HexColor $T.Primary

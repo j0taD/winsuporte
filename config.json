@@ -7,9 +7,9 @@
     "Subtitle": "Toolkit Portátil de Diagnóstico e Manutenção Windows",
     "Version": "1.0.0",
     "Theme": {
-        "Primary": "#0EA5E9",
-        "PrimaryHover": "#38BDF8",
-        "PrimaryDark": "#0369A1",
+        "Primary": "#2300BD",
+        "PrimaryHover": "#7C6BFF",
+        "PrimaryDark": "#2300BD",
         "BgMain": "#0B0F19",
         "BgSidebar": "#111827",
         "BgSurface": "#161E2E",
